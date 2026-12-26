@@ -93,3 +93,8 @@ a.row:hover .row-go { transform: translateX(3px); color: var(--accent-color); }
 /* Fokus keyboard terlihat jelas (aksesibilitas) */
 a:focus-visible, button:focus-visible { outline: 2px solid var(--link-color); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { *, *::after { transition: none !important; animation: none !important; } }
+
+@media (max-width: 480px) {
+    .footer-dot { display: none; }
+    .footer-studio { display: block; }
+}
